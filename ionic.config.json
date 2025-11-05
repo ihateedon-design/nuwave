@@ -1,0 +1,11 @@
+{
+  "name": "turnt-nuwave",
+  "integrations": {
+    "capacitor": {
+      "appId": "com.turntnuwave.app",
+      "appName": "Turnt Nuwave"
+    }
+  },
+  "type": "react",
+  "id": "turnt-nuwave"
+}

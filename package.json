@@ -1,0 +1,44 @@
+{
+  "name": "turnt-nuwave",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "mobile:build": "next build && npx cap copy",
+    "mobile:ios": "npx cap open ios",
+    "mobile:android": "npx cap open android",
+    "mobile:sync": "npx cap sync",
+    "ionic:serve": "ionic serve",
+    "ionic:build": "ionic build",
+    "ionic:capacitor:add": "ionic capacitor add",
+    "ionic:capacitor:run": "ionic capacitor run",
+    "ionic:capacitor:build": "ionic capacitor build"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
+    "@capacitor/ios": "^7.4.4",
+    "@ionic/core": "^8.7.9",
+    "@ionic/react": "^8.7.9",
+    "@ionic/react-router": "^8.7.9",
+    "@monaco-editor/react": "^4.7.0",
+    "@splinetool/react-spline": "^2.2.6",
+    "ionicons": "^8.0.13",
+    "next": "14.0.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.0",
+    "typescript": "^5"
+  }
+}
